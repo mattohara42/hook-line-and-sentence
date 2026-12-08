@@ -84,7 +84,7 @@ the numbers).
 
 **Before any cut in a fresh container:** `pip install Pillow numpy scipy`, and
 for the browser checks `cd /tmp && npm install playwright`. `tools/README.md`
-indexes all fifteen tools; the gear pipeline is `gear-ref.py` → prompt →
+indexes all sixteen tools; the gear pipeline is `gear-ref.py` → prompt →
 `gear-register.py` → `cut-angler.py --rod` → one `rig.gearArt` line.
 
 ## Waiting on Matt
